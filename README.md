@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, my name is Ramiar Chowdhury. This is where you can find all the projects I've been working on. 
+
+Here are a few of my favourites that I've worked on.
+
+
 
 <!--
 **ramiar-ch/ramiar-ch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
