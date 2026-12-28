@@ -4,6 +4,7 @@ Here you can find all my projects. Feel free to reach out with questions or PRs.
 I'm a student at the LSE studying Financial Mathematics and Statistics. I'm interested in quantitative finance and machine learning, but also spend some time researching AI consciousness.
 
 For any enquiries email: r.f.chowdhury@lse.ac.uk
+
 For more info on me, feel free to look at my portfolio: https://ramiar-ch.github.io/portfolio/
 
 <!--
