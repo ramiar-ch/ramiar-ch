@@ -1,8 +1,10 @@
-## Hi, my name is Ramiar Chowdhury. This is where you can find all the projects I've been working on. 
+Hi, my name is Ramiar Chowdhury. 
+Here you can find all my projects. Feel free to reach out with questions or PRs.
 
-Here are a few of my favourites that I've worked on.
+I'm a student at the LSE studying Financial Mathematics and Statistics. I'm interested in quantitative finance and machine learning, but also spend some time researching AI consciousness.
 
-
+For any enquiries email: r.f.chowdhury@lse.ac.uk
+For more info on me, feel free to look at my portfolio: https://ramiar-ch.github.io/portfolio/
 
 <!--
 **ramiar-ch/ramiar-ch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
