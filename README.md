@@ -1,7 +1,7 @@
 Hi, my name is Ramiar Chowdhury. 
 Here you can find all my projects. Feel free to reach out with questions or PRs.
 
-I'm a student at the LSE studying Financial Mathematics and Statistics. I'm interested in quantitative finance and machine learning, but also spend some time researching AI consciousness.
+I'm a student at the LSE studying Financial Mathematics and Statistics. I'm interested in quantitative finance, machine learning, and AI ethics.
 
 For any enquiries email: r.f.chowdhury@lse.ac.uk
 
